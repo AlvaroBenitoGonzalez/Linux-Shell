@@ -14,7 +14,7 @@ int main() {
 
     while (1)
     {
-        // get the input
+        // get the file in which the process is located
         if (getcwd(cwd, sizeof(cwd)) != NULL){
             printf("\033[1;32m%s >\033[0m ", cwd);
         } 
